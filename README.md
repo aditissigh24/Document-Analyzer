@@ -19,7 +19,7 @@ Both pipelines are built as LangGraph graphs with isolated, reusable subgraphs, 
 
 ### Query Pipeline
 
-![Query Pipeline Graph](docs/images/query-pipeline-graph.png)
+![Query Pipeline Graph](doc/images/query-pipeline-graph.png)
 
 ```
 query_agent → route → ┬─ global_reasoning ─┬→ query_agent → … → END
@@ -34,7 +34,7 @@ query_agent → route → ┬─ global_reasoning ─┬→ query_agent → … 
 
 ### Ingestion Pipeline
 
-![Ingestion Pipeline Graph](docs/images/ingestion-pipeline-graph.png)
+![Ingestion Pipeline Graph](doc/images/ingestion-pipeline-graph.jpeg)
 
 ```
 ingestion_agent → segmentation_agent → ┬─ analysis_agent  ─┬→ aggregation_agent → END
