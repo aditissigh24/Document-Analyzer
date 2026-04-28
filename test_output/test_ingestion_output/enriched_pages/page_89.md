@@ -1,0 +1,22 @@
+# **BOARD'S REPORT**
+
+*to the Non-executive Directors (other than Part-time Chairman) in fiscal 2025.*
+
+- *<sup>2</sup> Director with effect from February 17, 2024.*
+- *<sup>3</sup> The ratios are computed on annualized remuneration in the capacity of Executive Director, which was effective March 15, 2024 for Ajay Kumar Gupta.*
+- *<sup>4</sup> Ajay Kumar Gupta was appointed as Executive Director of the Bank effective March 15, 2024 with the salary increase of 108%.*
+- *<sup>5</sup> Anup Bagchi's last working day with the Bank was April 30, 2023. The ratio of his annualized remuneration to the median remuneration of the employees was 104:1 and the percentage increase in his remuneration was 4%.*
+
+### *Particulars of Senior Management Personnel (SMP)*
+
+#### *(a) Changes in SMP during fiscal 2024*
+
+ Atul Kumar, Divyesh Shah, Manish Maheshwari, Pankaj Kohli, Prachiti Lalingkar, Pramod Dubey, Rohit Poddar, Shamala Potnis, Swanandi Phalnikar and Vikas Singhvi were included in the list of senior management based on the eligibility criteria approved by the Board. Rajesh Nair, Saurabh Singh, Sudipta Roy, Ranganath Athreya, Vandana Jogani and Vishal Batra, were excluded from the list of senior management either owing to their retirement/resignation from the Bank or changes in the organization structure. Ajay Kumar Gupta was a senior management personnel for a period till March 14, 2024.
+
+#### *(b) List of SMP as on March 31, 2024*
+
+ Anindya Banerjee (Group Chief Financial Officer), Anish Madhavan (Group Chief Internal Auditor and Head Financial Crime Prevention), Anubhuti Sanghai (Head - Transaction Banking, Supply Chain Finance and Retail Trade Products), Anuj Bhargava (Head - Global Clients Group, Multi National Clients, Public Sector Undertaking and Advisory), Atul Arora (Head - Assets, Priority Sector Lending and Debt Service Management Group), Atul Kumar (Head - Payment Operations Group), Balaji V.V. (Chief Technology Officer), Bijith Bhaskar (Head - Cards, Payment Solutions, E-Commerce Ecosystem, Merchant Ecosystem and Consumer Finance), Divyesh Shah (Head - Operations Innovation, Digitisation, Analytics and Customer Relationship Management), G Srinivas (Chief Risk Officer), Hitesh Sachdev (Head – Start Up Engagement and Investments), Manish Maheshwari (Head - Treasury & Securities Services Group), Nilanjan Sinha (General Counsel), Pankaj Kohli (Head - Business Credit and Credit Policy – Business Banking), Partha Dey (Head - Services Sector; Retail Structured Finance and Financial Institutions Group), Prachiti Lalingkar (Company Secretary), Pramod Dubey (Head - Assets & Liabilities Operations), Pranav Mishra (Head - Customer 360, Deposits Products, Business & Service Centre Processes & Compliance, Marketing & Alliances and ATM), Prasanna Balachander (Group Head - Global Markets - Sales, Trading and Research), Pravendra Shah (Chief of Internal Vigilance), Rajesh Iyer (Head - Private Banking), Rajesh Rai (Business Head - Retail and Business Banking), Rohit Poddar (Head – Retail Credit & Credit Policy - Retail Banking and Mortgage Valuation Group), Sanjay Singhvi (Head - Trust Association Societies & Clubs and Government Banking Group), Shamala Potnis (Head - Central Reconciliation), Sidharatha Mishra (Head - Wealth, Digital Channels & Partnerships and Customer Service), Sriram Hariharan (Head - International Banking Group, Global Remittances and NRI Services), Subir Saha (Group Chief Compliance Officer), Sujit Ganguli (Head - Corporate Brand and Communications), Sumit Sanghai (Head - Large Clients Group, Capital Markets, Construction Realty & Funding Group, Asset Evaluation & Monetization, Custody and Financial Sponsors), Swanandi Phalnikar (Head - Trade Finance Operations Group), T K Srirang (Group Chief Human Resources Officer and Head Infrastructure Management & Services Group), Vikas Agarwal (Head – Financial Sponsors and Syndications), Vikas Singhvi (Head - Retail Remittance and International Operations), Vyom Upadhyay (Head - Data Science and Analytics).
+
+## **IV. Corporate Social Responsibility Committee** *Terms of Reference*
+
+ The functions of the Committee include review of corporate social responsibility (CSR) initiatives undertaken by the ICICI Group and the ICICI Foundation for Inclusive Growth, formulation and recommendation to the Board of a CSR Policy

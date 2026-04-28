@@ -118,14 +118,6 @@ cp .env.example .env   # macOS/Linux
 # Copy-Item .env.example .env  (PowerShell)
 ```
 
-Set the following in `.env`:
-
-```env
-OPENAI_API_KEY=sk-...
-MONGO_URI=mongodb://localhost:27017
-MONGO_DB_NAME=document_intelligence
-```
-
 ### 5. Start LangGraph Studio
 
 ```bash

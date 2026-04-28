@@ -1,0 +1,25 @@
+![](../images/_page_289_Picture_0.jpeg)
+
+## **CONSOLIDATED FINANCIAL STATEMENTS OF ICICI BANK LIMITED**
+
+## **SCHEDULES**
+
+forming part of the Consolidated Accounts (Contd.)
+
+## **4. Income taxes**
+
+ Income tax expense is the aggregate amount of current tax and deferred tax expense incurred by the Group. The current tax expense and deferred tax expense is determined in accordance with the provisions of the Income Tax Act, 1961 and as per Accounting Standard 22 - Accounting for Taxes on Income respectively. Deferred tax adjustments comprise changes in the deferred tax assets or liabilities during the year and change in tax rate.
+
+ Deferred tax assets and liabilities are recognised by considering the impact of timing differences between taxable income and accounting income for the current year and carry forward losses. Deferred tax assets and liabilities are measured using tax rates and tax laws that have been enacted or substantively enacted by the balance sheet date. The impact of changes in the deferred tax assets and liabilities is recognised in the profit and loss account.
+
+ Deferred tax assets are recognised and re-assessed at each reporting date, based upon the management's judgement as to whether their realisation is considered as reasonably certain. However, in case of domestic companies, where there is unabsorbed depreciation or carried forward loss under taxation laws, deferred tax assets are recognised only if there is virtual certainty of realisation of such assets.
+
+ In the consolidated financial statements, deferred tax assets and liabilities are computed at an individual entity level and aggregated for consolidated reporting.
+
+ Minimum Alternate Tax (MAT) credit is recognised as an asset to the extent there is convincing evidence that the Group will pay normal income tax during specified period, i.e., the period for which MAT credit is allowed to be carried forward as per prevailing provisions of the Income Tax Act 1961. In accordance with the recommendation contained in the guidance note issued by ICAI, MAT credit is to be recognised as an asset in the year in which it becomes eligible for set off against normal income tax. The Group reviews MAT credit entitlements at each balance sheet date and writes down the carrying amount to the extent there is no longer convincing evidence to the effect that the Group will pay normal income tax during the specified period.
+
+## **5. Claims and benefits paid**
+
+ In the case of general insurance business, claims incurred comprise claims paid, estimated liability for outstanding claims made following a loss occurrence reported and estimated liability for claims incurred but not reported (IBNR) and claims incurred but not enough reported (IBNER). Further, claims incurred also include specific claim settlement costs such as survey/legal fees and other directly attributable costs. Claims (net of amounts receivable from reinsurers/co-insurers) are recognised on the date of intimation based on internal management estimates or on estimates from surveyors/insured in the respective revenue account. Estimated liability for outstanding claims at the balance sheet date is recorded net of claims recoverable from/payable to co-insurers/re-insurers and salvage to the extent there is certainty of realisation and includes provision for solatium fund. Salvaged stock is recognised at estimated net realisable value based on independent valuer's report. Estimated liability for outstanding claim is determined by the management on the basis of ultimate amounts likely to be paid on each claim based on the past experience and in cases where claim payment period exceeds four years based on actuarial valuation. These estimates are progressively revalidated on availability of further information. Claims IBNR represent that amount of claims that may have been incurred during the accounting period but have not been reported or claimed. The claims IBNR provision also includes provision, if any, required for claims that have been incurred but are not enough reported (IBNER). The provision for claims IBNR/claims IBNER is based on an actuarial estimate duly certified by the Appointed Actuary of the entity. The actuarial estimate is derived in accordance with relevant IRDAI regulations and Guidance Note GN 21 issued by the Institute of Actuaries of India.
+
+ In the case of life insurance business, benefits paid comprise policy benefits and claim settlement costs, if any. Death and rider claims are accounted for on receipt of intimation. Survival and maturity benefits are accounted when due. Withdrawals and surrenders under non linked policies are accounted on the receipt of intimation. Amount payable on lapsed/discontinued policies are accounted for on expiry of lock-in-period of these policies. Surrenders, withdrawals and lapsation are disclosed at net of charges recoverable. Claim settlement cost, legal and other fees

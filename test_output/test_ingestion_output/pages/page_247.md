@@ -1,0 +1,34 @@
+# **FINANCIAL STATEMENTS OF ICICI BANK LIMITED**
+
+# **SCHEDULES**
+
+forming part of the Accounts (Contd.)
+
+The following table sets forth, top five grounds of complaints received by the Bank from customers for the year ended March 31, 2023.
+
+| Grounds of complaints       | No. of<br>complaints<br>pending at the<br>beginning of<br>the year | No. of<br>complaints<br>received<br>during the<br>year | % increase/<br>(decrease) in the<br>no. of complaints<br>received over<br>previous year | No. of<br>complaints<br>pending at<br>the end of<br>the year | Of 5, No. of<br>complaints<br>pending<br>beyond 30<br>days |
+|-----------------------------|--------------------------------------------------------------------|--------------------------------------------------------|-----------------------------------------------------------------------------------------|--------------------------------------------------------------|------------------------------------------------------------|
+| 1                           | 2                                                                  | 3                                                      | 4                                                                                       | 5                                                            | 6                                                          |
+| ATM/Debit Cards             | 3,655                                                              | 76,049                                                 | (50.4%)                                                                                 | 1,343                                                        | 148                                                        |
+| Credit Cards                | 3,312                                                              | 70,225                                                 | (49.1%)                                                                                 | 2,618                                                        | 367                                                        |
+| Internet/Mobile/ Electronic |                                                                    |                                                        |                                                                                         |                                                              |                                                            |
+| Banking                     | 2,018                                                              | 53,011                                                 | 25.9%                                                                                   | 9,109                                                        | 3,546                                                      |
+| Loans and advances          | 270                                                                | 11,026                                                 | (30.3%)                                                                                 | 211                                                          | 3                                                          |
+| Account opening/ difficulty |                                                                    |                                                        |                                                                                         |                                                              |                                                            |
+| in operation of accounts    | 144                                                                | 7,708                                                  | (27.4%)                                                                                 | 184                                                          | 5                                                          |
+| Others                      | 1,002                                                              | 30,318                                                 | (39.3%)                                                                                 | 964                                                          | 56                                                         |
+| Total                       | 10,401                                                             | 248,337                                                | (39.4%)                                                                                 | 14,429                                                       | 4,125                                                      |
+
+#### **56. Drawdown from reserves**
+
+ The Bank has not drawn any amount from reserves during the year ended March 31, 2024 (year ended March 31, 2023: Nil).
+
+## **57. Investor Education and Protection Fund**
+
+ The unclaimed dividend amount, due for transfer to the Investor Education and Protection Fund (IEPF) during the year ended March 31, 2024 and March 31, 2023, has been transferred without any delay.
+
+### **58. Implementation of IFRS converged Indian Accounting Standards**
+
+ In January 2016, the Ministry of Corporate Affairs issued the roadmap for implementation of new Indian Accounting Standards (Ind AS), converged with International Financial Reporting Standards (IFRS), for scheduled commercial banks, insurance companies and non-banking financial companies (NBFCs). However, currently the implementation of Ind AS for banks has been deferred by RBI till further notice pending the consideration of some recommended legislative amendments by the Government of India. The Bank is in an advanced stage of preparedness for implementation of Ind AS, as and when these are made applicable to the Indian banks. Further, there may be new regulatory guidelines and clarifications in some critical areas of Ind AS application, which the Bank will need to suitably incorporate in its implementation.
+
+ During FY2023, Reserve Bank of India, through its discussion paper on "Introduction of Expected Credit Loss framework for provisioning by banks" has proposed to adopt an expected credit loss framework based on the approach as per Indian Accounting Standard (Ind AS) 109, supplemented by regulatory backstops wherever necessary. Further, during FY2024, the Reserve Bank of India (RBI) issued a master direction on classification, valuation and operation of investment portfolio of commercial banks (Directions), 2023, which became effective from April 1, 2024. The revised master direction brings the classification and accounting of investments closer to Ind AS. The Bank has implemented the required changes as per the master direction with effect from April 1, 2024.

@@ -1,0 +1,25 @@
+![](../images/_page_75_Picture_0.jpeg)
+
+## **BOARD'S REPORT**
+
+Remuneration & Nomination Committee (BGRNC), approved the re-appointment of Sandeep Batra as Executive Director of the Bank for a further period of two years with effect from December 23, 2023 to December 22, 2025, subject to Reserve Bank of India (RBI) approval. The Board noted that this renewed term of two years is within the five years term as previously approved by the shareholders. RBI vide its letter dated December 20, 2023, communicated its approval for the re-appointment of Sandeep Batra as Executive Director of the Bank with effect from December 23, 2023 till December 22, 2025.
+
+The Members at the last AGM held on August 30, 2023 approved the re-appointment of Sandeep Bakhshi as Managing Director & Chief Executive Officer of the Bank for a period of three years with effect from October 4, 2023 to October 3, 2026, subject to approval of RBI. RBI vide its letter dated September 11, 2023 approved the re-appointment of Sandeep Bakhshi as Managing Director & CEO of the Bank with effect from October 4, 2023 to October 3, 2026.
+
+The Board at its meeting on November 24, 2023, based on the recommendation of BGRNC, approved the appointment of Ajay Kumar Gupta as an Additional Director and whole-time Director (designated as Executive Director) with effect from November 27, 2023 or the date of approval from RBI, whichever is later, for a period till November 26, 2026. Pursuant to approval granted by RBI, Ajay Kumar Gupta was appointed as an Executive Director on the Board effective March 15, 2024 till November 26, 2026. The Members through Postal Ballot on May 14, 2024 approved the appointment of Ajay Kumar Gupta as a Director and Whole-time Director (designated as Executive Director) with effect from March 15, 2024 till November 26, 2026.
+
+The Board at its meeting held on February 15-17, 2024, based on the recommendation of BGRNC, approved the appointment of Pradeep Kumar Sinha as an Additional (Independent) Director, for a period of five years from February 17, 2024, subject to the approval of Members. The Board at the said meeting, based on the recommendation of BGRNC, also approved the appointment of Pradeep Kumar Sinha as the Non-executive Part-time Chairman with effect from July 1, 2024 or the date of approval from RBI, whichever is later, in the vacancy that would be caused by the retirement of Girish Chandra Chaturvedi. The Members through Postal Ballot on May 14, 2024 approved the appointment of Pradeep Kumar Sinha as an Independent Director for a term of five consecutive years commencing February 17, 2024 to February 16, 2029. RBI vide its letter dated May 24, 2024, approved the appointment of Pradeep Kumar Sinha as Part-time Chairman of the Bank for a period of three years with effect from July 1, 2024.
+
+The Board at its meeting held on June 29, 2024, based on the recommendation of BGRNC, approved the appointment of Rohit Bhasin as an Additional (Independent) Director for a period of five years, with effect from July 26, 2024. His appointment is being proposed in the Notice of the forthcoming AGM through item no. 7.
+
+The Board at its meeting held on June 29, 2024, based on the recommendation of BGRNC, approved the appointment of Punit Sood as an Additional (Independent) Director for a period of five years, with effect from October 1, 2024. The approval of the Members for his appointment will be sought through Postal Ballot.
+
+Anup Bagchi ceased to be a Director of the Bank with effect from close of business hours on April 30, 2023 pursuant to his appointment as Managing Director & Chief Executive Officer of ICICI Prudential Life Insurance Company Limited with effect from June 19, 2023. To ensure a seamless transition, he assumed the office of Executive Director & Chief Operating Officer of ICICI Prudential Life Insurance Company Limited with effect from May 1, 2023. The Board acknowledges the valuable contribution and guidance provided by Anup Bagchi.
+
+The Board at its meeting held on March 16, 2023, based on the recommendation of BGRNC, approved the appointment of Prachiti Lalingkar as the Company Secretary & Compliance Officer and KMP of the Bank effective April 1, 2023 pursuant to the superannuation of Ranganath Athreya in July 2023.
+
+As on the date of this report, in terms of Section 203(1) of the Companies Act, 2013, Sandeep Bakhshi, Managing Director & CEO, Sandeep Batra, Executive Director, Rakesh Jha, Executive Director, Ajay Kumar Gupta, Executive Director, Anindya Banerjee, Group Chief Financial Officer and Prachiti Lalingkar, Company Secretary are the Key Managerial Personnel of the Bank.
+
+## **Declaration of Independence**
+
+All Independent Directors have given declarations that they meet the criteria of independence as laid down under Section 149 of the Companies Act, 2013 as amended and

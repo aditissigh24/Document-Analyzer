@@ -1,0 +1,23 @@
+## **OUR BUSINESS STRATEGY**
+
+empowering the customers with a Do-it-yourself (DIY) experience, providing real-time feedback. Smart BG Assist is enabled across channels and business centres. The Bank has enabled digital execution of BGs using e-stamping and e-signing solutions, through empanelled agencies, that make BGs paperless and help in their digital transmission. The Bank also provides a digital repository of BGs for the beneficiaries on Trade Online which helps them in managing their incoming BGs. The entire process is crafted in a manner that provides operational efficiency to all the stakeholders.
+
+Supply chain financing is an increased requirement from corporate clients for bringing in efficiency and scale within their supply chain ecosystem. The Bank's wide range of supply chain and structured trade products offer a one-stop solution to corporate clients and their supply chain partners, helping in optimising their working capital financing needs and thereby increasing efficiencies in their ecosystem. These supply chain solutions are offered digitally through various secured platforms namely OneSCF, Financial Supply Chain Management (FSCM), CorpConnect and DigitalLite, wherein corporates can seamlessly manage their supply chain requirements of payments, collections, data reconciliation and customised dashboards in a paperless environment.
+
+## **Digital Solutions for Non-Resident Indians**
+
+Non-Resident Indians (NRI) banking continues to be a key growth driver for the Bank's international banking business. The focus continues to be on improving customer experience through enhanced service architecture, value propositions and seamless processes, with the objective of capturing Customer 360° and market share.
+
+The Bank was amongst the first few to launch UPI facility for NRI customers. Currently this facility is available in ten countries – Australia, Canada, Hong Kong, Oman, Qatar, Saudi Arabia, Singapore, UAE, UK and USA. In addition, the welcome kit to on-board new customers on product and service offerings is now digital to add to the green initiatives. Simplified servicing at contact centres through voice biometrics eliminates the need for subsequent authentication.
+
+Facilitating frictionless cross-border remittance solutions has been the core strategy in re-designing the Bank's solutions for both inward and outward remittance needs of NRIs and resident Indians. On Money2India-US, the remittances platform has been upgraded and integrated for increasing the instant account verification of remitters. For inward remittances, the Bank continues to focus on partnerships with other banks and exchange houses as well as, synergies with the channel teams to enhance offline remittance flows and service.
+
+On retail outward remittances, focus continues on leveraging iMobile Pay channel for existing and new customers. As an industry-first initiative, full value transfers (Guaranteed Delivery Product) have been enabled for all retail outward remittances in USD and GBP currencies facilitating the beneficiaries to get full value for their underlying remittance transaction. Automation of final credit confirmation to remitters through an SMS based on the SWIFT Global Payments Innovation (SWIFT GPI) integration has also been implemented.
+
+## **b. Transforming into** *BankTech*
+
+In fiscal 2024, the *Bank to BankTech* journey has progressed with increased focus on technology platforms, embedded banking, cloud adoption, data platform and analytics. The Bank's efforts continue to be guided by the three pillars of scalability, resilience and security across technology solutions.
+
+As a part of the Bank's technology strategy, the Bank has created an enterprise architecture framework across digital platforms, data and analytics, micro services-based architecture, cloud computing, cognitive intelligence and other emerging technologies. Each facet of the architecture considers basic foundational elements of scalability, modularity, agility, availability and resilience besides being cloud native and digitally native.
+
+The Bank has also been reviewing the Generative AI framework and solutions for possible integration with applications currently used. The Bank has done an assessment of the opportunities and risks arising out of the Generative AI tools and models with initial focus towards creating internal tools to assist employees to serve customers better.

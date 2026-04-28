@@ -1,0 +1,13 @@
+## **RISK GOVERNANCE FRAMEWORK**
+
+## **Controls for IT Infrastructure Preventive Control** y Application Security Life Cycle (ASLC), Vulnerability Assessment and Penetration Testing (VAPT), Antivirus, Vendor Risk y Assessment, Firewall, Intrusion Detection System (IDS) y Access Management y Distributed Denial of Service (DDoS) Mitigation **Detective Control** y Security Operation Centre (SOC) Monitoring y Web Application Firewall y Network Operation Centre (NOC) Monitoring y RED Teaming Exercises **Responsive Control** y Incident Response Plan y Cyber Crisis Management Plan (CCMP) y Forensic Agreements with Partners
+
+## **PARTICIPATION IN EXTERNAL CYBERATTACK SIMULATIONS**
+
+The Bank conducts and participates in several cybersecurity attack simulation drills such as spear phishing drills on employees, Distributed Denial of Service (DDoS) attack drills for Internet Service Providers (ISPs), social engineering-based attacks on data centre staff to gain physical access etc. Business continuity and recovery drills are conducted to assess the Bank's ability and readiness to combat disasters, to ensure continuity of critical business processes at an acceptable level and limit the impact of the disaster on people, processes and infrastructure. The Bank periodically conducts cyber maturity assessments through a third-party, which is a comprehensive risk assessment of the cybersecurity posture of the Bank.
+
+The Bank believes in providing services to its customers in the safest and in a secure manner, keeping in mind that protection of data of its customers is as important as providing quality banking services across the spectrum. The Bank also undertakes campaigns to create awareness among customers on security aspects while banking through digital channels.
+
+In view of rapid digitisation and growing cyber threats it is very critical to respond quickly and effectively when security incidents occur. The Bank has a dedicated Cybersecurity Incident Response Team (CSIRT) to respond security incidents following a well documented Incident Response Plan. Further, the Bank has a Disaster Recovery (DR) plan to ensure continuity of critical services to customers and availability of identified critical systems during significant disruptions. In the event of a disaster, the Bank endeavours to resume business and operations to an acceptable level as per the Recovery Time Objectives (RTOs) for the application. The efficacy of the DR plan is established through periodic DR drills.
+
+There were no material incidents of security breaches or data loss during fiscal 2024.

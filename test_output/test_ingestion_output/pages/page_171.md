@@ -1,0 +1,23 @@
+## **FINANCIAL STATEMENTS OF ICICI BANK LIMITED SCHEDULES**
+
+forming part of the Accounts (Contd.)
+
+ The Bank considers an account as restructured, where for economic or legal reasons relating to the borrower's financial difficulty, the Bank grants concessions to the borrower, that the Bank would not otherwise consider. The moratorium granted to the borrowers based on RBI guidelines is not accounted as restructuring of loan. Certain specified guidelines by RBI requires the asset classification to be maintained as "Standard". Therefore, the borrowers where resolution plan was implemented under these guidelines are classified as standard restructured.
+
+Non-performing and restructured loans are upgraded to standard as per the extant RBI guidelines or host country regulations, as applicable.
+
+## *Provisioning:*
+
+In the case of corporate loans and advances, provisions are made for sub-standard and doubtful assets as per internal provisioning norms, subject to minimum provisioning requirements of RBI. Loss assets and the unsecured portion of doubtful assets are fully provided. For impaired loans and advances held in overseas branches, which are performing as per RBI guidelines, provisions are made as per the host country regulations. For loans and advances held in overseas branches, which are NPAs both as per the RBI guidelines and host country regulations, provisions are made at the higher of the provisions required as per internal provisioning norms and host country regulations. Provisions on homogeneous non-performing retail loans and advances, subject to minimum provisioning requirements of RBI, are made on the basis of the ageing of the loan. The specific provisions on non-performing retail loans and advances held by the Bank are higher than the minimum regulatory requirements.
+
+In respect of non-retail loans reported as fraud to RBI the entire amount, is provided over a period not exceeding four quarters starting from the quarter in which fraud has been detected. In respect of non-retail loans where there has been delay in reporting the fraud to the RBI or which are classified as loss accounts, the entire amount is provided immediately. In case of fraud in retail accounts, the entire amount is provided immediately. In respect of borrowers classified as non-cooperative borrowers or willful defaulters, the Bank makes accelerated provisions as per RBI guidelines.
+
+The Bank holds specific provisions against non-performing loans and advances and against certain performing loans and advances in accordance with RBI directions.
+
+ The Bank makes provision on restructured loans subject to minimum requirements as per RBI guidelines. Provision due to diminution in the fair value of restructured/rescheduled loans and advances is made in accordance with the applicable RBI guidelines.
+
+In terms of RBI guidelines, the NPAs are written-off in accordance with the Bank's policy. Amounts recovered against bad debts written-off are recognised in the profit and loss account.
+
+ The Bank maintains general provision on performing loans and advances in accordance with the RBI guidelines, including provisions on loans to borrowers having unhedged foreign currency exposure, provisions on loans to specific borrowers in specific stressed sectors, provision on exposures to step-down subsidiaries of Indian companies and provision on incremental exposure to borrowers identified as per RBI's large exposure framework. For performing loans and advances in overseas branches, the general provision is made at higher of aggregate provision required as per host country regulations and RBI requirement.
+
+ In addition to the provisions required to be held according to the asset classification status, provisions are held for individual country exposures including indirect country risk (other than for home country exposure). The countries are categorised into seven risk categories namely insignificant, low, moderately low, moderate, moderately high, high and very high, and provisioning is made on exposures exceeding 180 days on a graded scale ranging from 0.25% to 25%. For exposures with contractual maturity of less than 180 days, provision is required to be held at 25% of the rates applicable to exposures exceeding 180 days. The indirect exposure is reckoned at 50% of the exposure. If the Bank's net funded exposure in respect of a country is less than 1% of its total assets, no provision is required on such country exposure.

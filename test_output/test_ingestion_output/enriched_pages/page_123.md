@@ -1,0 +1,25 @@
+# **MANAGEMENT DISCUSSION & ANALYSIS**
+
+## **OPERATING ENVIRONMENT**
+
+Global growth momentum is expected to slow from 3.2% year-on-year in calendar year 2023 to 3.0% in calendar year 2024 led primarily by softer growth prospects in Europe and China. The US economy is showing continued resilience and is expected to grow above its trend pace. The moderate softening in global growth reflects the ongoing lagged effect of restrictive monetary policy weighing on demand, however a recession is unlikely. At the same time, headline inflation could continue to moderate. The persistence of services inflation could limit the scale of disinflation over fiscal 2024 as compared to that witnessed over H2-2023. Developed Market (DM) central banks are poised to ease policy with the European Central Bank (ECB) and Bank of England (BoE) expected to lead Federal Reserve Open Market Committee (FOMC) in commencing easing policy. Risks to the global growth outlook are to the downside, including a further escalation in geo-political tensions that pushes global energy prices sharply higher and monetary policy working to reduce inflation and compress growth much more than assumed.
+
+#### **Growth**
+
+In Q4-2024, India's real Gross Value Added (GVA) grew 6.5% year-on-year, while Gross Domestic Product (GDP) grew by 7.8% year-on-year led by lower subsidy payout. Given government infra spending, corporate capex cycle and real estate investment by households, we should see investment to remain the key driver of India's growth in coming years. Services demand is buoyant on the back of travel, real estate and financial services. Growth for fiscal 2024 has been revised higher at 8.2% year-on-year from 7.6% earlier. The upward revision is led by Q4-2024 GDP growth coming in far stronger than earlier estimated (lower subsidy payout).
+
+#### **Inflation**
+
+Inflation, as measured by the Consumer Price Index (CPI), softened from 5.7% year-on-year in March 2023 to 4.9% year-on-year in March 2024, compared to an average inflation of 5.4% year-on-year in fiscal 2024. Food inflation on the other hand rose to 7.7% year-onyear, while core inflation was lower at 3.2% year-on-year. The most important factor working in favour of inflation is the easing core inflation. Given the above backdrop CPI inflation is expected to average 4.5% for the year.
+
+# **Interest rates**
+
+In May 2022, the Monetary Policy Committee (MPC) delivered its first post-pandemic hike of 40 basis points, taking the repo rate to 4.4%. More rate hikes followed: 50 basis points in June 2022, 50 basis points in August 2022, 50 basis points in September 2022, 35 basis points in December 2022 and 25 basis points in February 2023, taking the cumulative rate hikes to 250 basis points during fiscal 2023. However, the MPC surprised markets by keeping the policy rate unchanged at 6.5% in the meeting held in April 2023, since then till the last MPC held in April 2024, the policy rate and the policy stance has been kept unchanged. The Reserve Bank of India (RBI) announced various measures to manage the liquidity conditions. For example, the RBI had announced a temporary incremental Cash Reserve Ratio (CRR) rate of 10.0% on the incremental deposits between May 19, 2023 and July 28, 2023. The same was reversed by October 7, 2023. Further, the RBI also announced that it would conduct Open Market Operation (OMO) sales to manage liquidity conditions. System liquidity reduced from an average of ` 25.0 billion in the month of March 2023 to ` -434.0 billion in March 2024. The transmission of monetary policy resulted in an increase in interest rates in the banking system. Between April 2023 and February 2024, the Weighted Average Lending Rate (WALR) of commercial banks on fresh rupee loans increased by 28 basis points. Since April 2022, the same has increased by 185 basis points.
+
+## **Financial markets**
+
+During fiscal 2024, the Rupee depreciated by 1.4% from ` 82.18 per USD at March 31, 2023 to ` 83.35 per USD at March 29, 2024. With the geopolitical tensions in West Asia, the Rupee touched ` 83.75 per USD at April 17, 2024. The benchmark S&P BSE Sensex increased by 24.85% during fiscal 2024 compared to 0.7% in fiscal 2023. The yields on the benchmark 10-year government securities was range bound, moving from 7.31% at March 31, 2023 to 7.06% at March 29, 2024, with a highest of 7.38% on October 9, 2023.
+
+#### **Banking sector trends**
+
+Non-food credit of the banking system displayed robust growth, with growth of 20.2% year-on-year in March 2024 (16.3% year-on-year ex merger) compared to 15.4% yearon-year in March 2023, with incremental credit growth of ` 22.2 trillion in the period April 2023 to March 2024. The fortnightly credit outstanding on 5th April showed 19.9% year-on-year growth (16.1% year-on-year ex merger). Sectoral break-up of credit data available till March 2024, credit growth was led by services at 22.9% year-on-year (20.2% year-on-year ex merger) and personal credit at 27.6% year-on-year (17.7% year-on-year ex merger). In addition, industry credit also showed an uptick in growth at 9.0% year-on-year (8.5% year-on-year ex merger).
