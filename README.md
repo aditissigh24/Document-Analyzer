@@ -141,26 +141,6 @@ Two graphs are registered in `langgraph.json`:
 
 ---
 
-## CLI Usage
-
-```bash
-# Ingest a PDF
-python -m main ingest "ICICI Bank Report.pdf"
-
-# Query a document
-python -m main query <doc_id> "Compare the risk discussion with the financial disclosures"
-
-# Check ingestion status
-python -m main status <doc_id>
-
-# Reset a document (dev only)
-python -m main reset <doc_id> --yes
-```
-
-See `queries.md` for ready-to-run prompt examples covering summarization, cross-section comparison, structured extraction, contradiction detection, and multi-hop reasoning.
-
----
-
 ## Project Structure
 
 ```
